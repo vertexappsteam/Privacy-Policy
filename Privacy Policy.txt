@@ -1,0 +1,17 @@
+FinCalc is your all-in-one financial companion designed to simplify complex calculations and help you make informed financial decisions. Whether you're planning a home loan, calculating your SIP returns, or managing your fixed deposits, FinCalc provides accurate results with intuitive visual insights.
+Key Features:
+EMI Calculator: Calculate monthly installments for Home, Car, and Personal loans with detailed amortization schedules.
+SIP Calculator: Estimate your future wealth with Systematic Investment Plan projections and growth charts.
+FD & RD Calculators: Plan your savings with Fixed Deposit and Recurring Deposit tools to see your maturity amounts.
+Lumpsum & SWP: Analyze one-time investments and systematic withdrawal plans for retirement or regular income.
+GST Calculator: Quickly calculate Goods and Services Tax (GST) for any amount with a single tap.
+Visual Insights: Interactive charts help you visualize your principal vs. interest components and investment growth.
+Persistent History: Save and access your previous calculations at any time. Never lose track of your financial plans.
+Modern UI: A sleek, high-performance interface with full Dark Mode support for a premium experience.
+Privacy First: Your financial data stays on your device. We do not collect any personal information.
+Why Choose FinCalc?
+Fast, accurate, and incredibly easy to use.
+Professional-grade financial tools in your pocket.
+Lightweight and optimized for all Android devices.
+No intrusive permissions required.
+Download FinCalc today and take control of your financial future!
